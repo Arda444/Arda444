@@ -33,8 +33,27 @@ Android ve Windows için uygulamalar geliştiriyorum. Test otomasyonunda sık te
   </tr>
 </table>
 
+## Kapalı kaynak projeler
+
+<table>
+  <tr>
+    <td width="22%"><strong><a href="https://phobes.com.tr/">Phobes ↗</a></strong></td>
+    <td width="78%">Görevleri, projeleri, takvimi ve notları tek yerde yönet.</td>
+  </tr>
+  <tr>
+    <td><strong>Bordo Kurdele</strong></td>
+    <td>Ürünleri incele, sipariş ver ve kargonu takip et.</td>
+  </tr>
+  <tr>
+    <td><strong>Mutluer Bale</strong></td>
+    <td>Bale okulunu tanı, sahne gösterilerini ve fotoğraf galerisini keşfet.</td>
+  </tr>
+</table>
+
 ## Kullandığım diller
 
+<!-- diller:baslangic -->
 <img src="./assets/diller.svg" width="100%" alt="C# %47,9 · Kotlin %38,5 · JavaScript %6,8 · PowerShell %5,2 · Python %1,6 · Batchfile %0,1’den az">
 
 <sub>Bu dört projede GitHub’ın ölçtüğü kod boyutlarına göre dil dağılımı. Aralık 2026.</sub>
+<!-- diller:bitis -->

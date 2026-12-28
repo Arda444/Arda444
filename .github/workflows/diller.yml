@@ -1,0 +1,40 @@
+name: Dil grafiğini güncelle
+
+on:
+  schedule:
+    - cron: '23 4 * * *' # Türkiye saatiyle 07.23
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profil-dilleri
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    if: github.repository == 'Arda444/Arda444' && github.ref == 'refs/heads/kaynak'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: kaynak
+
+      - name: Açık projelerdeki dil dağılımını hesapla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/diller.py
+
+      - name: Yalnız değişen grafiği ve açıklamasını kaydet
+        run: |
+          git add -- assets/diller.svg README.md
+          if git diff --cached --quiet; then
+            echo "Dil grafiği zaten güncel."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Profildeki dil dağılımını güncelle'
+          git push origin HEAD:refs/heads/kaynak
