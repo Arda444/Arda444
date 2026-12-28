@@ -53,7 +53,7 @@ Android ve Windows için uygulamalar geliştiriyorum. Test otomasyonunda sık te
 ## Kullandığım diller
 
 <!-- diller:baslangic -->
-<img src="./assets/diller.svg" width="100%" alt="C# %47,9 · Kotlin %38,5 · JavaScript %6,8 · PowerShell %5,2 · Python %1,6 · Batchfile %0,1’den az">
+<img src="./assets/diller.svg" width="100%" alt="C# %47,9 · Kotlin %38,5 · JavaScript %6,8 · PowerShell %5,2 · Python %1,6 · Batchfile &lt; %0,1">
 
-<sub>Bu dört projede GitHub’ın ölçtüğü kod boyutlarına göre dil dağılımı. Aralık 2026.</sub>
+<sub>GitHub’ın 4 açık projemde ölçtüğü kod boyutlarına göre hesaplanır. Her gün otomatik kontrol edilir.</sub>
 <!-- diller:bitis -->
